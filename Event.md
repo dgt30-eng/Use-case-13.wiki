@@ -4,7 +4,7 @@ The event is the main part of this data ingestion API. This element is where the
 
 - URL: {baseUrl}/v1/**events**
 
-- Body (* required):
+- Body:
   
   ```
   {
@@ -23,26 +23,28 @@ The event is the main part of this data ingestion API. This element is where the
   }
   ```
   
-  - companyId * (text)
+  **\* = Required field**
   
-  - actionId * (text)
+  - companyId * (text): certificate CN
   
-  - beaconId * (text): identificador de la baliza
+  - actionId * (text): unique event identifier
+  
+  - beaconId * (text): unique beacon identifier (for example, the MAC)
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
   
-  - timestamp * (UTC time): date and time in UTC format of when the event was generated
+  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time
   
-  - lonStart * (decimal number): longitude coordinates where the event was generated
+  - lonStart * (decimal number): longitude in WGS 84 coordinate systems where the event was generated
   
-  - latStart * (decimal number): latitude coordinates where the event was generated
+  - latStart * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - lonEnd (decimal number): longitude coordinates where the event was generated
+  - lonEnd (decimal number): longitude in WGS 84 coordinate system where the event was generated
   
-  - latEnd (decimal number): latitude coordinates where the event was generated
+  - latEnd (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
   - informationQualityId * (integer number): identifier of the type of information quality. Possible values in / informationQualities
   
   - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes
   
-  - speed (integer number): speed at which the element is at the moment it sends the event
+  - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event

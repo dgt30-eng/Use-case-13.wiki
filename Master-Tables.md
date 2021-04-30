@@ -4,7 +4,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**beaconTypes**
+- URL: {baseUrl}/masterTables/v1/**beaconTypes**
 
 - Returns list of elements (id, name)
   
@@ -21,7 +21,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**deviceTypes**
+- URL: {baseUrl}/masterTables/v1/**deviceTypes**
 
 - Returns list of elements (id, name)
   
@@ -38,7 +38,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**vehicleTypes**
+- URL: {baseUrl}/masterTables/v1/**vehicleTypes**
 
 - Returns list of elements (id, name)
   
@@ -55,7 +55,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**informationQualities**
+- URL: {baseUrl}/masterTables/v1/**informationQualities**
 
 - Returns list of elements (id, name)
   
@@ -78,7 +78,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**changeTables**
+- URL: {baseUrl}/masterTables/v1/**changeTables**
 
 - Returns list of elements (id, name, changedTimestamp)
   
