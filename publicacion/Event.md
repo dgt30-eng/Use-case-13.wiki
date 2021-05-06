@@ -18,7 +18,7 @@ The event is the main part of this data ingestion API. This element is where the
       "lonEnd": 40.36586,
       "latEnd": 40.36586,
       "informationQualityId": 1,
-      "deviceTypeId": 1,
+      "deviceTypeId": 1,
       "speed": 120
   }
   ```
