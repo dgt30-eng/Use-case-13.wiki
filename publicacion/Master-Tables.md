@@ -29,7 +29,7 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Baliza"
+          "name": "Baliza"
       }
   ]
   ```
@@ -46,7 +46,7 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Car"
+          "name": "Car"
       }
   ]
   ```
