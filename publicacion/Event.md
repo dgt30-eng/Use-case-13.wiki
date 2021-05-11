@@ -17,7 +17,7 @@ The event is the main part of this data ingestion API. This element is where the
       "latStart": -3.45368,
       "lonEnd": 40.36586,
       "latEnd": 40.36586,
-      "informationQualityId": 1,
+      "hdop": 1,
       "deviceTypeId": 1,
       "speed": 120
   }
@@ -43,7 +43,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - latEnd (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - informationQualityId * (integer number): identifier of the type of information quality. Possible values in / informationQualities
+  - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes
   
