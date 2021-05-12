@@ -12,7 +12,7 @@ The event is the main part of this data ingestion API. This element is where the
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
-      "timestamp": "2021-03-15T13:34:00.000",
+      "timestamp": "2021-03-15T13:34:00.000Z",
       "lonStart": -3.45368,
       "latStart": -3.45368,
       "lonEnd": 40.36586,
@@ -33,7 +33,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
   
-  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time
+  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
   - lonStart * (decimal number): longitude in WGS 84 coordinate systems where the event was generated
   
