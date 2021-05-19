@@ -8,7 +8,6 @@ The event is the main part of this data ingestion API. This element is where the
   
   ```json
   {
-      "companyId": "v2client.acme.com",
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
@@ -24,8 +23,6 @@ The event is the main part of this data ingestion API. This element is where the
   ```
   
   **\* = Required field**
-  
-  - companyId * (text): certificate CN
   
   - actionId * (text): unique event identifier
   
