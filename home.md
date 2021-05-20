@@ -1,5 +1,13 @@
 **Use Case 13** is dedicated to information related to the protection in real time of cyclists circulating on the road network.
 
+Within the DGT 3.0 platform, the following is implemented:
+
+- An interface that allows providers to send information in real time about their users who are riding bicycles on national roads
+
+- Publication of validated information through the outbox interface so that any third party authorized by DGT can consume the real-time location of cyclists to inform users of their applications / vehicles
+
+- The implementation of a logic to validate the information received to avoid problems derived from the inaccuracy of the GPS of the devices when sending their position and incorrect reception of the data.
+
 All requests made to the API must be sent to the following URL (URL base):
 
 > https://use-case-13-dev.cmobility30.es:8443
