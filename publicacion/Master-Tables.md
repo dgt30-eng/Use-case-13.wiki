@@ -12,7 +12,11 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Individual"
+      },
+      {
+          "id": 2,
+          "name": "Group"
       }
   ]
   ```
@@ -26,12 +30,21 @@ These endpoints return information about the types of data that can make up the 
 - Returns list of elements (id, name)
   
   ```json
+  ```json
   [
       {
           "id": 1,
           "name": "Baliza"
+      },
+      {
+          "id": 2,
+          "name": "App"
       }
   ]
+  ```
+  
+  ```
+  
   ```
 
 #### Vehicle Types
@@ -47,6 +60,14 @@ These endpoints return information about the types of data that can make up the 
       {
           "id": 1,
           "name": "Car"
+      },
+      {
+          "id": 2,
+          "name": "Motorbike"
+      },
+      {
+          "id": 3,
+          "name": "Bicycle"
       }
   ]
   ```
