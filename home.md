@@ -41,3 +41,7 @@ Subscription to the service of this use case must be through the topic:
 > usecase13/events
 
 See more information and a connection example [here](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
+
+#### Information available:
+
+The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.
