@@ -28,7 +28,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconId * (text): unique beacon identifier (for example, the MAC)
   
-  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
+  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Individual, 2 = Group
   
   - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
@@ -42,7 +42,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes
+  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = App
   
   - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
