@@ -44,7 +44,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = App
   
-  - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+  - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
 #### Requirements
 
