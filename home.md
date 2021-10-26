@@ -14,11 +14,10 @@ Both the publication and subscription functionality require different access cer
 
 Below are the URLs with which each functionality is accessed:
 
-| Mode         | URL                                         | Description                                                                             |
-| ------------ | ------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Publication  | https://use-case-13-dev.cmobility30.es:8443 | Current endpoint of the development environment that will be **disabled** as of July 26 |
-| Publication  | https://pre.cmobility30.es/use-case-13      | Client integration environment endpoint for publishing                                  |
-| Subscription | mqtt://mqtt.pre.cmobility30.es:8883         | Integration environment endpoint for subscription                                       |
+| Mode         | URL                                    | Description                                            |
+| ------------ | -------------------------------------- | ------------------------------------------------------ |
+| Publication  | https://pre.cmobility30.es/use-case-13 | Client integration environment endpoint for publishing |
+| Subscription | mqtt://mqtt.pre.cmobility30.es:8883    | Integration environment endpoint for subscription      |
 
 The two functionalities are described below.
 
