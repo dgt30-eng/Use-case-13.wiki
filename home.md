@@ -27,7 +27,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - General details for making a request:
 
-> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/home)
+> [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/home)
 
 - The details of the master tables and data that can compose the event:
 
@@ -90,6 +90,6 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - latEnd (decimal number): latitude in WGS 84 coordinate system where the event was generated
 
-See more information and a connection example [here](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
+See more information and a connection example [here](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
