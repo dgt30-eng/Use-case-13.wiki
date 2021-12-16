@@ -98,7 +98,7 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 See more information and a connection example [here](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
-**Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
+
 
 ## Errors
 
