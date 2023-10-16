@@ -30,15 +30,15 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Individual, 2 = Group
   
-  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
+  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 15 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
   - lonStart * (decimal number): longitude in WGS 84 coordinate systems where the event was generated
   
   - latStart * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - lonEnd (decimal number): longitude in WGS 84 coordinate system where the event was generated
+  - lonEnd (decimal number): longitude in WGS 84 coordinate system where the event ended
   
-  - latEnd (decimal number): latitude in WGS 84 coordinate system where the event was generated
+  - latEnd (decimal number): latitude in WGS 84 coordinate system where the event ended
   
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
@@ -56,4 +56,4 @@ In order to maintain the quality of the messages, the following requirements wil
 
 - The position provided by the GPS must not have an error greater than 5 meters
 
-- A maximum age of 30 seconds from UTC time is required
+- A maximum age of 15 seconds from UTC time is required
