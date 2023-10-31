@@ -10,7 +10,7 @@ The event is the main part of this data ingestion API. This element is where the
   {
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
-      "beaconTypeId": 1,
+      "beaconTypeId": 2,
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lonStart": -3.45368,
       "latStart": -3.45368,
@@ -18,7 +18,8 @@ The event is the main part of this data ingestion API. This element is where the
       "latEnd": 40.36586,
       "hdop": 1,
       "deviceTypeId": 1,
-      "speed": 120
+      "speed": 120,
+      "eventTypeId": 2
   }
   ```
   
@@ -57,3 +58,5 @@ In order to maintain the quality of the messages, the following requirements wil
 - The position provided by the GPS must not have an error greater than 5 meters
 
 - A maximum age of 15 seconds from UTC time is required
+
+- The fields lonEnd and latEnd are required if beaconTypeId is of type 2 = Group
