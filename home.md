@@ -10,6 +10,8 @@ The platform has two different functionalities for the **publication (sending)**
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
+**Everything related to MQTT is temporarily disabled.**
+
 Below are the URLs with which each functionality is accessed:
 | Mode | URL | Description |
 |------|-----|-------------|
