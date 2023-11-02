@@ -6,7 +6,7 @@ Within the DGT 3.0 platform, the following is implemented:
 - Publication of validated information through the outbox interface so that any third party authorized by DGT can consume the real-time location of cyclists to inform users of their applications / vehicles
 - The implementation of a logic to validate the information received to avoid problems derived from the inaccuracy of the GPS of the devices when sending their position and incorrect reception of the data.
 
-The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API ~~and the second through a real-time MQTT service~~.
+The platform has two different functionalities for the **publication (sending)** ~~and for the **subscription (reception)**~~ of information. The first is through a REST API ~~and the second through a real-time MQTT service~~.
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
@@ -14,7 +14,7 @@ Below are the URLs with which each functionality is accessed:
 | Mode | URL | Description |
 |------|-----|-------------|
 | Publication | <https://pre.cmobility30.es/use-case-13> | Client integration environment endpoint for publishing |
-| Subscription | <mqtt://mqtt.pre.cmobility30.es:8883> | Integration environment endpoint for subscription |
+| ~~Subscription~~ | ~~<mqtt://mqtt.pre.cmobility30.es:8883>~~ | ~~Integration environment endpoint for subscription~~ |
 
 The two functionalities are described below.
 
