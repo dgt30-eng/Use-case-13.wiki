@@ -60,3 +60,7 @@ In order to maintain the quality of the messages, the following requirements wil
 - A maximum age of 15 seconds from UTC time is required
 
 - The fields lonEnd and latEnd are required if beaconTypeId is of type 2 = Group
+
+- The order and quantity of the messages are set out below:
+  1. Events of type **Activado**, as many messages as the activity of the cyclists lasts.
+  2. Events of type **Apagado**, a single message.
