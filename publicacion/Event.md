@@ -57,7 +57,7 @@ In order to maintain the quality of the messages, the following requirements wil
 
 - The position provided by the GPS must not have an error greater than 5 meters
 
-- A maximum age of 15 seconds from UTC time is required
+- A maximum age of 15 seconds from UTC time is required, and that they are not future timestamp events.
 
 - The fields lonEnd and latEnd are required if beaconTypeId is of type 2 = Group
 
