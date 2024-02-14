@@ -86,7 +86,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 - ~~lonEnd (decimal number): longitude in WGS 84 coordinate system where the event ended~~
 - ~~latEnd (decimal number): latitude in WGS 84 coordinate system where the event ended~~
 
-~~See more information and a connection example~~ [~~here~~](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT)~~.~~
+~~See more information and a connection example~~ [~~here~~](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT)~~.~~
 
 ## Errors
 
