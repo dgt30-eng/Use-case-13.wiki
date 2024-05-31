@@ -2,7 +2,7 @@
 
 **Publication**
 
-- [Master Tables](publicacion/Master-Tables)
+- [Master Tables](Master-Tables)
 
 - [Event](publicacion/Event)
 
