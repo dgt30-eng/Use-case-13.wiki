@@ -6,7 +6,7 @@ Within the DGT 3.0 platform, the following is implemented:
 - Publication of validated information through the outbox interface so that any third party authorized by DGT can consume the real-time location of cyclists to inform users of their applications / vehicles
 - The implementation of a logic to validate the information received to avoid problems derived from the inaccuracy of the GPS of the devices when sending their position and incorrect reception of the data.
 
-The platform has two different functionalities for the **publication (sending)** ~~and for the **subscription (reception)**~~ of information. The first is through a REST API ~~and the second through a real-time MQTT service~~.
+The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
@@ -16,7 +16,7 @@ Below are the URLs with which each functionality is accessed:
 | Mode | URL | Description |
 |------|-----|-------------|
 | Publication | <https://pre.cmobility30.es/use-case-13> | Client integration environment endpoint for publishing |
-| ~~Subscription~~ | ~~<mqtt://mqtt.pre.cmobility30.es:8883>~~ | ~~Integration environment endpoint for subscription~~ |
+| Subscription | <ssl://preproduction.cmobility30.es:8883> | Integration environment endpoint for subscription trough MQTT |
 
 The two functionalities are described below.
 
@@ -36,57 +36,40 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](https://github.com/dgt30-eng/Use-case-13/wiki/Event)
 
-## ~~Subscription~~
+## Subscription
 
-~~This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:~~
+This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:
 
-**~~MQTT (MQ Telemetry Transport)~~** ~~is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.~~
+**MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.
 
-~~The protocol supports a single messaging pattern, the **Publish-Subscribe** pattern: each message is published on a topic that must be subscribed to in order to receive the information.~~
+The protocol supports a single messaging pattern, each message is published in a topic to which you must subscribe to receive the information
 
-~~Subscription to the service of this use case must be through the topic:~~
+Subscription to the service of this use case must be through the topic:
 
-> ~~usecase13/events~~
+> out_usecase13_cyclists
 
-~~In the topic, the events are published in JSON format. Here you can see an example:~~
+In the topic, the events are published in JSON format. Here you can see an example:
 
 ```json
 {
-    "actionId": "CLI_235",
-    "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
-    "beaconTypeId": 2,
+    "actionId": "f6df58ea71de392c9e783d8b1a4a94f34a3403sdcf1dff660fe31ae7e6beaa1e",
     "timestamp": "2021-03-15T13:34:00.000Z",
     "lonStart": -3.45368,
-    "latStart": -3.45368,
+    "latStart": -4.45368,
     "lonEnd": 40.36586,
-    "latEnd": 40.36586,
-    "hdop": 1,
-    "deviceTypeId": 1,
-    "speed": 120,
+    "latEnd": 41.36586,
     "eventTypeId": 2,
-    "provinceId": 40,
-    "road": "A-601",
-    "pk": 64.73,
-    "direction": "UP"
 }
 ```
+- **actionId** (Text): Unique identifier of an event.
+- **timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time.
+- **lonStart** (Decimal number): longitude of WGS 84 type coordinates where the event has been generated.
+- **latStart** (Decimal number): latitude of WGS 84 type coordinates where the event has been generated.
+- **lonEnd** (Decimal number): longitude of WGS 84 type coordinates where the event has been generated.
+- **latEnd** (Decimal number): latitude of WGS 84 type coordinates where the event has been generated.
+- **eventTypeId** (Decimal number): Event type identifier
 
-- ~~actionId (text): unique identifier of the event~~
-- ~~beaconId (text): unique identifier of the beacon (for example, the MAC)~~
-- ~~beaconTypeId (integer number): beacon type identifier. 1 = Individual, 2 = Group~~
-- ~~timestamp (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 15 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC~~
-- ~~deviceTypeId (integer number): identifier of the type of device from which the information is sent. 1 = Baliza, 2 = App~~
-- ~~speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event~~
-- ~~provinceId (integer number): identifier of the province where the event is generated according to the~~ [~~INE~~](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
-- ~~road (integer number): official name of the road where the event is generated~~
-- ~~pk (integer number): kilometer point where the event is generated~~
-- ~~direction (String): direction of the road where the event is generated. UP = Upward direction, DOWN = Downward direction, UNKNOWN = Unknown~~
-- ~~lonStart (decimal number): longitude in WGS 84 coordinate system where the event was generated~~
-- ~~latStart (decimal number): latitude in WGS 84 coordinate system where the event was generated~~
-- ~~lonEnd (decimal number): longitude in WGS 84 coordinate system where the event ended~~
-- ~~latEnd (decimal number): latitude in WGS 84 coordinate system where the event ended~~
-
-~~See more information and a connection example~~ [~~here~~](https://github.com/dgt30-eng/General/wiki/MQTT)~~.~~
+More information and an example connection can be found [here](https://github.com/dgt30-eng/General/wiki/MQTT).
 
 ## Errors
 
