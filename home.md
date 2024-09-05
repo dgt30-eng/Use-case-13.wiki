@@ -61,6 +61,8 @@ In the topic, the events are published in JSON format. Here you can see an examp
     "eventTypeId": 2,
 }
 ```
+Description of the fields for the use case of "Cyclists" through the DGT 3.0 platform.
+
 - **actionId** (Text): Unique identifier of an event.
 - **timestamp** (UTC Date): Date and time in UTC format of the moment in which the event was generated. It needs to be a maximum of 30 seconds old with respect to UTC time.
 - **lonStart** (Decimal number): longitude of WGS 84 type coordinates where the event has been generated.
